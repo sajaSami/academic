@@ -1,0 +1,1563 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acdemices </title>
+    <style>
+        body {
+            text-align: right;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .main {
+            background-image: url(img/main.jpg);
+            background-repeat: no-repeat;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            padding-top: 50px;
+        }
+        .all {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            /* justify-content: flex-end;
+            align-items: flex-end; */
+        }
+       
+        
+
+        .main .contatiner .contents {
+            color: black;
+            width: 50%;
+        
+        }
+        .main .contatiner  {
+          display: flex;
+          flex-direction: row;
+          justify-content: flex-end;
+          align-items: center;
+
+        }
+        .main .contatiner h2 {
+            color: black;
+            font-size: 25px;
+            margin-bottom: 15px;
+
+        }
+
+        .main .contatiner p {
+            font-size: 20px;
+
+        }
+
+        .main .contatiner button {
+            width: 150px;
+            height: 35px;
+            margin-top: 15px;
+            color: white;
+            background-color: #761C33;
+            border-radius: 50px;
+            border: none;
+            font-size: 20px;
+
+
+        }
+
+        /* ---------------------------- */
+        .main .submain {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
+margin-bottom: -10%;
+        }
+
+        .main .submain .icon {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            align-items: center;
+
+
+        }
+
+        .main .submain .icon img {
+            margin: 5px;
+
+        }
+
+        .main .submain .subcontainer {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            background-color: #e5b2bf;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main .subcontainer .item {
+            padding: 15px;
+            margin: 10px;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            align-items: flex-end;
+        }
+
+        .main .subcontainer .item img,
+        .main .subcontainer .item h3,
+        .main .subcontainer .item p {
+            margin-top: 10px;
+        }
+
+        /* ---------------slider ---------------- */
+        .recent {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding-top: 160px;
+            padding-bottom: 60px;
+        }
+
+        .recent .container {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            ;
+        }
+
+        .recent h2 {
+            text-align: right;
+            margin-bottom: 10px;
+        }
+
+        .recent .row {
+
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .recent .row .data p {
+
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .recent .row .icon {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .recent .row .icon img {
+            margin-left: 10px;
+        }
+
+        .recent .slider {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .recent .item {
+            width: 300px;
+            position: relative;
+            border-radius: 20px;
+            border: 1px solid rgb(235, 235, 235);
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .recent .item .boxdata {
+            padding: 15px;
+        }
+
+        .recent .item .boxdata h3 {
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        .recent .item .boxdata .data {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .recent .item .boxdata .button {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .recent .item .boxdata .button button img {
+            height: 15px;
+            width: 15px;
+            margin-right: 15px;
+        }
+
+        .recent .item .boxdata .button button span {
+            color: #761C33;
+        }
+
+        .recent .item .boxdata .button button {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            width: 12 0px;
+            height: 40px;
+            background-color: #f6f4f4;
+            border: none;
+            border-radius: 50px;
+
+        }
+
+        .recent .item img {
+            display: block;
+            width: 100%;
+
+        }
+
+        .recent .item .data img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            margin-left: 10px;
+
+        }
+
+        .recent .item .lang {
+            color: white;
+            background-color: #761C33;
+            width: 30px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 50%;
+            position: absolute;
+            font-size: 10px;
+            top: 10px;
+            left: 10px;
+        }
+
+        .recent .pointdata {
+
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .recent .pointdata .active {
+            height: 20px;
+            width: 20px;
+            margin: 5px;
+            border-radius: 50%;
+            background-color: #761C33;
+        }
+
+        .recent .pointdata .point {
+            height: 15px;
+            width: 15px;
+            margin: 5px;
+            border-radius: 50%;
+            background-color: #e5b2bf;
+        }
+
+        /* -------------------- sectionBack -------------- */
+        .sectionback {
+            padding-top: 80px;
+            padding-bottom: 80px;
+            height: auto;
+            background-image: url(img/back.jpg);
+            position: relative;
+            color: white;
+        }
+
+        .sectionback .transback {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(23, 23, 23, 0.5);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+
+        .sectionback .container {
+
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .sectionback .container .box {
+            width: 200px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .sectionback .container .box .data {
+            margin-right: 10px;
+        }
+
+        /* -------------- certificte ------------- */
+        .certificte {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding-top: 60px;
+            padding-bottom: 60px;
+        }
+
+        .certificte .container {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            ;
+        }
+
+        .certificte h2 {
+            text-align: right;
+        }
+
+        .certificte .row {
+
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .certificte .row .data p {
+
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .certificte .row .icon {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .certificte .row .icon img {
+            margin-left: 10px;
+        }
+
+        .certificte .slider {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .certificte .item {
+            width: 250px;
+            position: relative;
+            border-radius: 20px;
+            border: 1px solid rgb(235, 235, 235);
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .certificte .item .boxdata {
+            padding: 15px;
+        }
+
+        .certificte .item .boxdata h3 {
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        .certificte .item .boxdata span {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            color: #bb002f;
+        }
+
+
+        .certificte .item img {
+            display: block;
+            width: 100%;
+
+        }
+
+        .certificte .item .iconrow {
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            top: 34%;
+            left: 20px;
+
+        }
+
+
+        .recent .item .lang {
+            color: white;
+            background-color: #761C33;
+            width: 30px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 50%;
+            position: absolute;
+            font-size: 10px;
+            top: 10px;
+            left: 10px;
+        }
+
+        .certificte .pointdata {
+
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .certificte .pointdata .active {
+            height: 20px;
+            width: 20px;
+            margin: 5px;
+            border-radius: 50%;
+            background-color: #761C33;
+        }
+
+        .certificte .pointdata .point {
+            height: 15px;
+            width: 15px;
+            margin: 5px;
+            border-radius: 50%;
+            background-color: #e5b2bf;
+        }
+
+        /* ---------------- onecertificate ------------- */
+        .onecertificate {
+            padding-top: 40px;
+            padding-bottom: 40px;
+            background-color: #e5b2bf;
+            position: relative;
+        }
+
+        .onecertificate .container {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .onecertificate .container .content,
+        .onecertificate .container .images {
+            width: 520px;
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            align-items: flex-end;
+
+        }
+
+        .onecertificate .container .content h3 {
+            width: 160px;
+            text-align: right;
+            margin-bottom: 10px;
+        }
+
+        .onecertificate .container button {
+            width: 150px;
+            height: 35px;
+            margin-top: 15px;
+            color: white;
+            background-color: #761C33;
+            border-radius: 50px;
+            border: none;
+            font-size: 20px;
+
+        }
+
+        .onecertificate .container .images {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .onecertificate .container .images .oneimages img {
+            display: block;
+            width: 150px;
+            height: 150px;
+            margin-right: 20px;
+        }
+
+        .onecertificate .container .images .otherimage {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .onecertificate .container .images .otherimage .img1 {
+            width: 180px;
+            height: 180px;
+            margin-top: -70px;
+        }
+
+        .onecertificate .container .images .otherimage .img2 {
+            width: 160px;
+            height: 160px;
+            margin-top: 40px;
+            margin-bottom: -80px;
+        }
+
+        .onecertificate .point1,
+        .onecertificate .point2,
+        .onecertificate .point3,
+        .onecertificate .point4 {
+            display: block;
+
+            border-radius: 50%;
+            position: absolute;
+
+
+        }
+
+        .onecertificate .point1 {
+
+            height: 15px;
+            width: 15px;
+            background-color: #761C33;
+            top: 15%;
+            left: 12%;
+
+        }
+
+        .onecertificate .point2 {
+            display: block;
+            height: 13px;
+            width: 13px;
+            background-color: #36d09d;
+            top: 6%;
+            left: 50%;
+
+        }
+
+        .onecertificate .point3 {
+            display: block;
+            height: 10px;
+            width: 10px;
+            background-color: #7a3848;
+
+            top: 60%;
+            left: 14%;
+
+        }
+
+        .onecertificate .point4 {
+            display: block;
+            height: 13px;
+            width: 13px;
+            background-color: #95351881;
+            top: 80%;
+            left: 50%;
+
+        }
+
+        /* ------------ recent 2 ---------- */
+        .recent .data {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .recent .data button {
+            width: 190px;
+            height: 40px;
+            padding: 2px 15px;
+            border: 1px solid rgb(193, 190, 190);
+            border-radius: 50px;
+            background: transparent;
+            margin-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        .recent .data .active {
+
+            border: 1.5px solid #761C33;
+            color: #761C33;
+            font-weight: bold;
+        }
+
+        .watches {
+            padding-top: 100px;
+        }
+        .watches  .data, .recent  .data  {
+         width:auto;
+        }
+     
+        /* -------------discount ------------ */
+        .discount {
+            padding-top: 20px;
+        }
+
+        .discount .percent {
+            position: absolute;
+            top: 20px;
+            right: 0px;
+            color: white;
+            background-color: #761C33;
+            padding: 3px 10px;
+        }
+
+        /* ------------- instructors ----------- */
+        .instructors {
+            padding-top: 40px;
+        }
+
+        .instructors .slider .item {
+
+            width: 250px;
+            text-align: center;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: none;
+        }
+
+        .instructors .slider .item img {
+            height: 120px;
+            width: 120px;
+        }
+
+        /* ------------- partner ------------- */
+        .partner {
+            padding-top: 20px;
+        }
+
+        .partner .slider {
+            justify-content: center;
+        }
+
+        .partner .slider .item {
+            width: 120px;
+            height: 120px;
+            padding: 10px;
+            border: none;
+            border-radius: 50%;
+            box-shadow: 0px 0px 10px black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 20px;
+        }
+
+        .partner .slider .item img {
+            width: 80px;
+            height: 80px;
+
+        }
+
+        /* --------------- contact --------- */
+        .contact {
+            background-color: #761C33;
+            color: white;
+            padding-top: 35px;
+            padding-bottom: 35px;
+        }
+
+        .contact .container {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .contact .container .btn-submit {
+            background-color: #fff;
+            color: #761C33;
+            border: none;
+            width: 120px;
+            border-radius: 50px;
+            padding: 10px 20px;
+            font-weight: bold;
+
+        }
+
+        .contact .container .btn-email {
+            background-color: transparent;
+            color: #761C33;
+            border: 1px solid #fff;
+            border-radius: 50px;
+            padding: 10px 40px;
+            width: 290px;
+            color: #fff;
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .contact .container .data h3 {
+            color: #fff;
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .contact .container .data p {
+            color: rgb(216, 216, 216);
+            text-align: right;
+        }
+
+        /* ---------------footer ------------ */
+        .footer {
+            padding-top: 40px;
+            padding-bottom: 40px;
+
+        }
+
+        .footer .container {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: flex-start;
+            text-align: right;
+        }
+
+        .footer .container .contactdata,
+        .discover .link,
+        .data {
+            width: 350px;
+        }
+
+        .footer .container h3 {
+            font-weight: bold;
+            margin-bottom: 10px;
+
+        }
+
+        .footer .container p {
+            color: #b9b9b9;
+        }
+
+        .footer .container .data p {
+            line-height: 25px;
+        }
+
+        .footer .container a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .footer .container .link p,
+        .discover p {
+
+            margin: 5px 0;
+        }
+
+        .footer .container .link img,
+        .discover img {
+            height: 15px;
+            width: 15px;
+            margin-left: 10px;
+        }
+
+        .footer .container .last {
+            margin-top: 18px;
+                }
+
+        .footer .container .social {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .footer .container .social img {
+            height: 15px;
+            width: 15px;
+            margin-left: 10px;
+        }
+
+        
+
+        /* ------------- header ----------- */
+        header {
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+
+        header .container {
+            width: 80%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .container .btn-lang {
+            padding: 2px 10px;
+            background-color: #e5e1e1;
+            border-radius: 50px;
+            border: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header .container .btn-lang img,
+        header .container .arrow img,
+        header .container .discover img {
+            width: 10px;
+            height: 10px;
+            margin-right: 4px;
+        }
+
+        header .container .btn-newacount {
+            padding: 2px 15px;
+            background-color: transparent;
+            border-radius: 50px;
+            color: #761C33;
+            border: 1px solid #761C33;
+
+        }
+
+        header .container a {
+            text-decoration: none;
+        }
+
+        header .container .active {
+            color: #761C33;
+
+        }
+        
+
+        header .container input {
+
+            border: none;
+            border-right: 1px solid #b9b9b9;
+            padding-right: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <button class="btn-lang"><img src="img/Stroke 3.png" alt=""><span>AR</span></button>
+            <button class="btn-newacount">حساب جديد</button>
+            <a href="">تسجيل دخول</a>
+            <a href=""> عن الاكاديمية</a>
+            <a href=""> دبلومات تنفيذية</a>
+            <a href=""> اقترح دورة</a>
+            <p class="arrow"><img src="img/Stroke 3.png" alt=""><span>شهادات تخصصية</span></p>
+            <p class="arrow"><img src="img/Stroke 3.png" alt=""><span>الدورات </span></p>
+            <a href="" class="active">الرئيسية</a>
+            <div class="btn-search"><span class="s_icon"><img src="img/Search.png" alt=""></span><input
+                    style="text-align: right;" type="text" placeholder="ماذا تريد أن تتعلم؟"> <span
+                    class="discover"><img src="img/Stroke 3.png" alt="">يستكشف</span></div>
+            <p class="logo"><img src="img/Group.png" alt=""></p>
+        </div>
+    </header>
+    <section class="main">
+        <div class="all">
+            <div class="contatiner">
+                <div class="contents">
+                    <h2>من أجل فعلٍ مبني على المعرفة</h2>
+                    <p>الشرق أكاديميا منصة إلكترونية تقدم مجموعة من المقررات الأكاديمية التي تساهم في نشر المعارف
+                        المتعلقة
+                        بالعلوم الإجتماعية والإنسانية بين أوساط الناشطين، والفاعلين المجتمعيين، معززة بذلك الفعل
+                        المستنير.
+                    </p>
+                    <button>سجل مجاناً</button>
+
+                </div>
+            </div>
+            <div class="submain">
+                <div class="icon">
+                    <img src="img/Bitmap.png" alt="">
+                    <img src="img/Bitmap1.png" alt="">
+
+                </div>
+                <div class="subcontainer">
+                    <div class="item">
+                        <img src="img/icon2.png" alt="">
+                        <h3>مقررات مجانية</h3>
+                        <p> انضم إلى مقررات مميزة واكتسب المعرفة في الوقت والزمان المناسب لك.</p>
+                    </div>
+                    <div class="item">
+                        <img src="img/icon3.png" alt="">
+                        <h3>إثبات مهنية</h3>
+                        <p>عزز سيرتك الذاتية بإصدار شهادة معتمدة من جمعية الاعتماد الأمريكية.</p>
+                    </div>
+                    <div class="item">
+                        <img src="img/icon1.png" alt="">
+                        <h3>المعرفة</h3>
+                        <p>تعلم أكثر عن العلوم الاجتماعية وسياسة الشرق الأوسط من محاضرين أكاديميين مميزين.</p>
+                    </div>
+                    <div class="item">
+                        <img src="img/Arrow - Right.png" alt="">
+                        <h3>ماذا
+                            ستسفيد؟</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recent">
+        <div class="container">
+            <h2>أحدث المقررات</h2>
+            <div class="row">
+                <div class="icon">
+                    <img src="img/leftarrow.png" alt="">
+                    <img src="img/rightarrow.png" alt="">
+                </div>
+                <div class="data">
+                    <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                </div>
+            </div>
+            <div class="slider">
+                <div class="item">
+                    <span class="lang">ع</span>
+                    <img src="img/slider1.png" alt="">
+                    <div class="boxdata">
+                        <h3>مدخل إلى الإدارة العامة</h3>
+                        <p>في الشرق الأوسط، إما أن يكون الشباب خاضعين لجهود التنمية، وإما فاعلين للتنمية</p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="lang">EN</span>
+                    <img src="img/slider2.png" alt="">
+                    <div class="boxdata">
+                        <h3>مقدمة في السياسة السيبرانية</h3>
+                        <p>يبحث المقرر في أسس السياسية السيبرانية من خلال تسليط الضوء على أبرز النظريات </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="lang">EN</span>
+                    <img src="img/slider3.png" alt="">
+                    <div class="boxdata">
+                        <h3>الفلسفة السياسية </h3>
+                        <p>يبحث المقرر في أسس السياسية السيبرانية من خلال تسليط الضوء على أبرز النظريات </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="pointdata">
+                <span class="point ">
+
+                </span>
+                <span class="point">
+
+                </span>
+                <span class="active">
+
+                </span>
+
+            </div>
+        </div>
+    </section>
+    <section class="sectionback">
+        <div class="transback">
+            <div class="container">
+                <div class="box">
+                    <div class="data">
+                        <h3>+1420</h3>
+                        <p>المقررات</p>
+                    </div>
+                    <div class="icon">
+                        <img src="img/box_icon4.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="data">
+                        <h3>+2031</h3>
+                        <p>الشهادات</p>
+                    </div>
+                    <div class="icon">
+                        <img src="img/box_icon3.png" alt="">
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="data">
+                        <h3>+1202</h3>
+                        <p>الجنسيات</p>
+                    </div>
+                    <div class="icon">
+                        <img src="img/box_icon2.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="data">
+                        <h3>+5208</h3>
+                        <p>الطلاب</p>
+                    </div>
+                    <div class="icon">
+                        <img src="img/box_icon1.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="certificte">
+        <div class="container">
+            <h2> شهادات التخصص</h2>
+            <div class="row">
+                <div class="icon">
+                    <img src="img/leftarrow.png" alt="">
+                    <img src="img/rightarrow.png" alt="">
+                </div>
+                <div class="data">
+                    <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                </div>
+            </div>
+            <div class="slider">
+                <div class="item">
+                    <img src="img/leftarrow.png" alt="" class="iconrow">
+                    <img src="img/certificate4.png" alt="">
+                    <div class="boxdata">
+                        <h3> شهادة التخصص في سياسات الشرق الأوسط</h3>
+                        <p> تزود هذه الشهادة الطالب بالمفاهيم الأساسية والأسئلة المركزية في العلوم السياسية. عند
+                            الانتهاء منها بنجاح يكتسب الطلاب معرفة بأصول النظرية </p>
+                        <span>أكمل 4 من أصل 6 مقررات</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img/leftarrow.png" alt="" class="iconrow">
+                    <img src="img/certificate3.png" alt="">
+                    <div class="boxdata">
+                        <h3> شهادة التخصص في الإسلام والسياسة</h3>
+                        <p> تزود هذه الشهادة الطالب بالمفاهيم الأساسية والأسئلة المركزية في العلوم السياسية. عند
+                            الانتهاء منها بنجاح يكتسب الطلاب معرفة بأصول النظرية </p>
+                        <span>أكمل 4 من أصل 6 مقررات</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img/leftarrow.png" alt="" class="iconrow">
+                    <img src="img/certificate2.png" alt="">
+                    <div class="boxdata">
+                        <h3> شهادة التخصص في العلوم السياسية</h3>
+                        <p> تزود هذه الشهادة الطالب بالمفاهيم الأساسية والأسئلة المركزية في العلوم السياسية. عند
+                            الانتهاء منها بنجاح يكتسب الطلاب معرفة بأصول النظرية </p>
+                        <span>أكمل 4 من أصل 6 مقررات</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img/leftarrow.png" alt="" class="iconrow">
+                    <img src="img/certificate1.png" alt="">
+                    <div class="boxdata">
+                        <h3> شهادة التخصص في سياسات الشرق الأوسط</h3>
+                        <p> تسعى هذه المجموعة من المقررات لإعطاء مقدمة في السياسة في منطقة الشرق. عند الحصول على الشهادة
+                            سيكون لدى الطلاب معرفة </p>
+                        <span>أكمل 4 من أصل 6 مقررات</span>
+                    </div>
+                </div>
+            </div>
+            <div class="pointdata">
+                <span class="point ">
+
+                </span>
+                <span class="point">
+
+                </span>
+                <span class="point ">
+
+                </span>
+
+                <span class="active">
+
+                </span>
+
+            </div>
+        </div>
+    </section>
+    <section class="onecertificate">
+        <span class="point1"></span>
+        <span class="point2"></span>
+        <span class="point3"></span>
+        <span class="point4"></span>
+        <span class="point5"></span>
+        <div class="container">
+            <div class="content">
+                <h3>شاهد الدورة واحصل على شهادة مجانية</h3>
+                <p>الشرق أكاديميا منصة إلكترونية تقدم مجموعة من المقررات الأكاديمية التي تساهم في نشر المعارف المتعلقة
+                    بالعلوم الإجتماعية والإنسانية بين أوساط الناشطين، والفاعلين المجتمعيين، معززة بذلك الفعل المستنير.
+                </p>
+                <button>سجل مجاناً</button>
+            </div>
+            <div class="images">
+                <div class="oneimages">
+                    <img src="img/one_cer1.png" alt="">
+                </div>
+                <div class="otherimage">
+                    <img src="img/one_cer2.png" class="img1" alt="">
+                    <img src="img/one_cer3.png" class="img2" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recent watches">
+        <div class="container">
+            <h2> الدورات الأكثر مشاهدة</h2>
+            <div class="row">
+                <div class="icon">
+                    <img src="img/leftarrow.png" alt="">
+                    <img src="img/rightarrow.png" alt="">
+                </div>
+                <div class="data">
+                    <button>مقدمة في سياسات الشرق</button>
+                    <button>مقررات متخصصة حول إقليم الشرق</button>
+                    <button class="active">مقدمات فى العلوم الاجتماعية</button>
+                </div>
+            </div>
+            <div class="slider">
+                <div class="item">
+                    <span class="lang">EN</span>
+
+                    <img src="img/slider3.png" alt="">
+                    <div class="boxdata">
+                        <h3>مدخل إلى الإدارة العامة</h3>
+                        <p>في الشرق الأوسط، إما أن يكون الشباب خاضعين لجهود التنمية، وإما فاعلين للتنمية</p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="lang">ع</span>
+                    <img src="img/slider2.png" alt="">
+                    <div class="boxdata">
+                        <h3>مقدمة في السياسة السيبرانية</h3>
+                        <p>يبحث المقرر في أسس السياسية السيبرانية من خلال تسليط الضوء على أبرز النظريات </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="lang">ع</span>
+                    <img src="img/slider1.png" alt="">
+                    <div class="boxdata">
+                        <h3>الفلسفة السياسية</h3>
+                        <p>يبحث المقرر في أسس السياسية السيبرانية من خلال تسليط الضوء على أبرز النظريات </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="pointdata">
+                <span class="point ">
+
+                </span>
+                <span class="point">
+
+                </span>
+                <span class="active">
+
+                </span>
+
+            </div>
+        </div>
+    </section>
+    <section class="recent discount">
+        <div class="container">
+            <h2>أحدث المقررات</h2>
+            <div class="row">
+                <div class="icon">
+                    <img src="img/leftarrow.png" alt="">
+                    <img src="img/rightarrow.png" alt="">
+                </div>
+                <div class="data">
+                    <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                </div>
+            </div>
+            <div class="slider">
+                <div class="item">
+                    <span class="percent">50%</span>
+                    <img src="img/slider3.png" alt="">
+                    <div class="boxdata">
+                        <h3>الفلسفة السياسية</h3>
+                        <p>يبحث المقرر في أسس السياسية السيبرانية من خلال تسليط الضوء على أبرز النظريات </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="percent">50%</span>
+                    <img src="img/slider2.png" alt="">
+                    <div class="boxdata">
+                        <h3>مقدمة في السياسة السيبرانية</h3>
+                        <p>يبحث المقرر في أسس السياسية السيبرانية من خلال تسليط الضوء على أبرز النظريات </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="percent">50%</span>
+                    <img src="img/slider1.png" alt="">
+                    <div class="boxdata">
+                        <h3>مدخل إلى الإدارة العامة </h3>
+                        <p>في الشرق الأوسط، إما أن يكون الشباب خاضعين لجهود التنمية، وإما فاعلين للتنمية </p>
+                        <div class="data">
+                            <img src="img/man.png" alt="">
+                            <p>عصام عبد الشافي</p>
+                        </div>
+                        <div class="button">
+                            <button>
+                                <img src="img/Arrowregiter.png" alt="">
+                                <span>تسجيل الآن</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="pointdata">
+                <span class="point ">
+
+                </span>
+                <span class="point">
+
+                </span>
+                <span class="active">
+
+                </span>
+
+            </div>
+        </div>
+    </section>
+    <section class="recent instructors">
+        <div class="container">
+            <h2> المحاضرون</h2>
+            <div class="row">
+                <div class="icon">
+                    <img src="img/leftarrow.png" alt="">
+                    <img src="img/rightarrow.png" alt="">
+                </div>
+                <div class="data">
+                    <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                </div>
+            </div>
+            <div class="slider">
+                <div class="item">
+                    <img src="img/ins1.png" alt="">
+                    <div class="boxdata">
+                        <h3>عصام عبد الشافي</h3>
+                        <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img/ins2.png" alt="">
+                    <div class="boxdata">
+                        <h3>عصام عبد الشافي</h3>
+                        <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img/ins3.png" alt="">
+                    <div class="boxdata">
+                        <h3>عصام عبد الشافي</h3>
+                        <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img/ins4.png" alt="">
+                    <div class="boxdata">
+                        <h3>عصام عبد الشافي</h3>
+                        <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="pointdata">
+                <span class="point ">
+
+                </span>
+                <span class="point">
+
+                </span>
+                <span class="active">
+
+                </span>
+
+            </div>
+        </div>
+    </section>
+    <section class="recent partner">
+        <div class="container">
+            <h2> شركاء النجاح</h2>
+            <div class="row">
+                <div class="icon">
+                    <img src="img/leftarrow.png" alt="">
+                    <img src="img/rightarrow.png" alt="">
+                </div>
+                <div class="data">
+                    <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص</p>
+                </div>
+            </div>
+            <div class="slider">
+                <div class="item">
+                    <img src="img/icon_partner1.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/icon_partner2.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/icon_partner3.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/icon_partner4.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/icon_partner5.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/icon_partner6.png" alt="">
+                </div>
+
+            </div>
+            <div class="pointdata">
+                <span class="point ">
+
+                </span>
+                <span class="point">
+
+                </span>
+                <span class="active">
+
+                </span>
+
+            </div>
+        </div>
+    </section>
+    <section class="contact">
+        <div class="container">
+            <button class="btn-submit">ارسال</button>
+            <button class="btn-email">أدخل عنوان البريد الالكتروني</button>
+            <div class="data">
+                <h3>التحق بدبلوم الشرق</h3>
+                <p>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة</p>
+            </div>
+        </div>
+    </section>
+    <section class="footer">
+        <div class="container">
+            <div class="contactdata">
+                <h3>تواصل معنا</h3>
+                <p>Al Sharq Forum – London hub</p>
+                <p>2-6 Boundary Row</p>
+                <p>Road SE1 8HPLondon, UK.</p>
+                <p class="last">academia@sharqforum.org</p>
+                <div class="social">
+                    <img src="img/facebook.png" alt="">
+                    <img src="img/twiter.png" alt="">
+                    <img src="img/instagram-2.png" alt="">
+                    <img src="img/linkden.png" alt="">
+                </div>
+            </div>
+            <div class="link">
+                <h3>روابط سريعة</h3>
+                <p><a href="">اتصل بنا </a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+                <p><a href="">التسعير</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+                <p>
+                    <a href="">البنود و الظروف</a><span><img src="img/Arrow - Right.png" alt=""></span>
+                </p>
+                <p><a href="">خصوصية</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+
+                <p><a href="">التقيمات</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+
+                <p><a href="">المكافآت</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+
+            </div>
+            <div class="discover">
+                <h3> يستكشف</h3>
+                <p><a href=""> تسجيل دخول
+                    </a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+                <p><a href="">من نحن
+                    </a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+                <p>
+                    <a href=""> الدورات</a><span><img src="img/Arrow - Right.png" alt=""></span>
+                </p>
+                <p><a href="">التخصصات</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+
+                <p><a href="">دبلومات</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+
+                <p><a href="">المدربين</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+                <p><a href="">مركز المساعدة
+                    </a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+                <p><a href="">المدربين</a><span><img src="img/Arrow - Right.png" alt=""></span></p>
+            </div>
+            <div class="data">
+                <h3>الشرق أكاديميا</h3>
+                <p>الشرق أكاديميا منصة إلكترونية تقدم مجموعة من المقررات الأكاديمية التي تساهم في نشر المعارف المتعلقة
+                    بالعلوم الإجتماعية والإنسانية بين أوساط الناشطين، والفاعلين المجتمعيين، معززة بذلك الفعل المستنير.
+                </p>
+                <div class="google">
+                    <img src="img/Google Play Badge US.png" alt="">
+                    <img src="img/appstore.png" alt="">
+                </div>
+                <div class="icon">
+                    <img src="img/asic.png" alt="">
+                    <img src="img/aaa.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+   
+    </section>
+    
+</body>
+
+</html>
